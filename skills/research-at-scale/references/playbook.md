@@ -19,11 +19,12 @@ Load this reference when you need concrete channels, search tactics, or a vettin
 - **Follow visual & metadata trails**: Screenshots, column headers, watermarks, and comment threads in community posts almost always reveal the upstream tool or maintainer—search those exact names to reach the original source.
 - **Check for shared upstreams**: If multiple tables or posts repeat the exact same typos, gaps, or row order, treat them as one upstream source rather than independent verification.
 
-## 3. Vetting Low-Cost Paid Datasets (Before Recommending)
+## 3. Evaluating Paid Datasets (Match Scrutiny to Cost)
 
-1. **Does it actually answer the decision?** Check whether it keeps **historical records** (e.g., past closed batches, first-open dates, multi-year history) rather than overwriting with today's status, and whether it can be **exported/computed** (CSV/Excel/structured table, not locked screenshots).
-2. **Spot-check beyond the seller's showcase**: Test a few tricky cases (an older year, a less popular entity, a renamed item) against primary sources; flag red flags (unclear provenance, unauthorized personal data, shared-account logins, unfamiliar macros/executables).
-3. **Hand off clearly (zero unauthorized action)**: Give the verified link/channel, price, what the sample confirmed or left unverified, rough time saved vs. DIY, and optional short questions the user can ask the seller (historical coverage, export format, update cadence). Never fabricate listings, prices, or links.
+- **Trivial, bounded cost (e.g., a few to a few dozen RMB/USD) → bias toward action**: Don't demand 100% proof upfront or reject a cheap listing just because the preview looks partial, slightly dated, or awkward to export. Even partial records, column clues, or a fast dead-end check can pay off massively. Note any visible caveats briefly and recommend taking the low-risk shot.
+- **Meaningful spend or recurring subscriptions → vet before buying**: Check whether it keeps **historical records** (past closed batches, first-open dates, multi-year history rather than overwritten current status), can be **exported/computed** (CSV/Excel vs. locked screenshots), and holds up on a few tricky spot-checks (older years, less popular or renamed items) beyond the seller's showcase.
+- **Safety red flags (any price)**: Flag unclear provenance involving unauthorized personal data, shared-account logins, or unfamiliar macros/executables.
+- **Hand off clearly (zero unauthorized action)**: Give the verified link/channel, price, expected upside vs. visible caveats, and (if useful for pricier items) 2–3 short questions the user can ask the seller. Never fabricate listings, prices, or links.
 
 ## 4. Quick Sanity Checks Once You Have Bulk Data
 
