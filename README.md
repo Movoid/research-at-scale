@@ -8,10 +8,12 @@ research-at-scale/
 │   ├── SKILL.md
 │   └── references/
 │       └── playbook.md
+├── SOURCES.md
 └── README.md
 ```
 
 - **安装方式**：将 `skills/research-at-scale` 完整目录复制或软链到宿主 agent 支持的 skills 路径，保持 `SKILL.md` 与 `references/` 的相对结构。
 - **核心内容**：
-  - [SKILL.md](skills/research-at-scale/SKILL.md)：面向重要、长期、需多角度深入分析的调研主题——优先用浏览器/平台工具通过活人社区深挖私域、小程序与公开大库；关键数据缺失或自建成本过高时，主动去淘宝/闲鱼等渠道评估“花小钱买时间”，严禁拿着残缺垃圾数据静默输出垃圾分析。
-  - [references/playbook.md](skills/research-at-scale/references/playbook.md)：反查隐藏数据源、付费资料验货与大规模数据分析避坑的可选实战参考。
+  - [SKILL.md](skills/research-at-scale/SKILL.md)：面向重要、长期、需多角度深入分析的调研主题——优先用浏览器/平台工具通过活人社区深挖私域、小程序与公开大库；关键数据缺失或自建成本过高时，以“以小博大”思路主动查淘宝/闲鱼等低价成品，严禁拿着残缺垃圾数据静默输出垃圾分析。
+  - [references/playbook.md](skills/research-at-scale/references/playbook.md)：隐藏数据源与另类数据（AltData/Scuttlebutt）渠道地图、反查手法、分级付费评估与大规模分析避坑参考。
+  - [SOURCES.md](SOURCES.md)：参考过的外部开源 Skill 与情报/调研方法论来源，便于后续跟进更新。

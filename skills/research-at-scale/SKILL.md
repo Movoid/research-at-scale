@@ -30,7 +30,8 @@ One-by-one searching is slow, misses items, loses deleted historical records, an
 Generic search APIs (e.g., Exa, Tavily, standard web search) only see the surface web. High-value datasets frequently live behind **private domains, WeChat/Alipay mini-programs, shared spreadsheets (e.g., Feishu/Notion/Tencent Docs), vertical apps, or JS-rendered portals**.
 
 - **Proactively use your browser and platform tools**: When search APIs return shallow SEO fluff or fragmented posts, switch to whatever browser automation or platform CLIs exist in your harness (e.g., `opencli`, `agent-browser`, built-in browser tools, site CLIs) rather than settling for weak snippets.
-- **Mine high-human-density communities for clues**: Search **live lifestyle and practitioner communities** (e.g., Xiaohongshu, Zhihu, Bilibili, Douban, Niuke, Reddit, niche forums) for how real users actually get the data—tool names, mini-programs, shared docs, maintainer handles, screenshots, and comment-section leads.
+- **Mine high-human-density communities for clues**: Search **live lifestyle and practitioner communities** (e.g., Xiaohongshu, Zhihu, Bilibili, Douban, Niuke, Reddit, niche forums) for how real users actually get the data—tool names, mini-programs, shared docs, maintainer handles, screenshots, and **comment-section leads** (comments often beat post bodies).
+- **Use web archives & periphery signals when direct sources fail**: Recover deleted historical pages via web archives (e.g., Wayback Machine), and check indirect "digital exhaust" or periphery actors (e.g., procurement bids, regulatory filings, job boards, ad libraries, prediction markets, video/podcast transcripts, supplier/user reviews) before giving up.
 - **Respect access boundaries**: Follow platform rules and never bypass CAPTCHAs, auth walls, or paywalls; hand off login or payment to the user when needed.
 
 ## 3. Prefer Public Bulk Data First — Escalate to "Spend Small Money" Over Garbage Data
