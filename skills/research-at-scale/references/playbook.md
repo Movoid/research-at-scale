@@ -12,7 +12,7 @@ Load this reference when you need concrete channels, search tactics, or a vettin
 | **Private domains & vertical circles** | WeChat/Alipay mini-programs, Feishu/Notion/Tencent shared docs, Zhishi Xingqiu (知识星球), Telegram channels, brokerage/industry report portals | Long-term maintained historical tables, vertical insider toolkits, analyst-compiled datasets, and early niche releases | Trace clues from community screenshots, watermarks, comments, and tutorials |
 | **Low-cost data marketplaces** | Taobao, Xianyu, creator shops, short-term memberships | Cheap curated tables (a few to a few dozen RMB), **"代找" (search-for-hire) services**, bundled industry reports, and ex-practitioner SOPs or historical datasets | Browser / platform search; inspect previews, update logs, and buyer reviews |
 | **Official & open bulk archives** | Official archive indexes, Wayback Machine / web archives, public APIs, GitHub repos/releases, academic data appendices | Authoritative baseline registries (denominators), recovering **deleted historical pages**, and primary-source spot-checking | Bulk exports, paginated indexes, archive snapshots, or structured downloads |
-| **Digital exhaust & periphery signals** *(AltData / Scuttlebutt)* | Procurement bids (招投标/中标), regulatory/EIA filings (环评/备案/交易所问询函), job boards, patent filings, ad libraries (e.g., Meta Ads Library), prediction markets (e.g., Polymarket), video/podcast transcripts | Ground-truth leading indicators before PR/news catches up; triangulating claims via suppliers, competitors, ex-employees, or paying customers | Platform/official portals, transcript search, browser inspection |
+| **Digital exhaust & periphery signals** *(AltData / Scuttlebutt)* | Procurement bids (招投标/中标), regulatory/EIA filings (环评/备案/交易所问询函), job boards, patent filings, ad libraries (e.g., Meta Ads Library), prediction markets (e.g., Polymarket), video/podcast transcripts | Early proxy signals before PR/news catches up; triangulating claims via suppliers, competitors, ex-employees, or paying customers *(verify before treating as fact)* | Platform/official portals, transcript search, browser inspection |
 
 ## 2. Reverse-Sourcing Tactics
 
@@ -30,6 +30,6 @@ Load this reference when you need concrete channels, search tactics, or a vettin
 
 ## 4. Quick Sanity Checks Once You Have Bulk Data
 
-- **Denominator & missingness**: Know the true target population; report coverage explicitly and note whether missing data clusters in older years or smaller entities. Never fill missing values with zero.
+- **Denominator & missingness**: Establish an independent denominator when possible; when no full registry exists, state explicitly that the true population is unknown and gauge coverage via multi-source overlap, marginal new finds, and known blind spots. Never fill missing values with zero.
 - **Same-cohort & definition checks**: Compare the same matched cohort across years alongside overall averages (to avoid composition-shift illusions), and spot-check column definitions/footnotes across years before merging.
 - **Silent truncation**: Verify total counts, unique keys, and last pages on exports or paginated tables so you don't analyze a clipped slice.

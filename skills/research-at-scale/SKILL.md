@@ -31,7 +31,7 @@ Generic search APIs (e.g., Exa, Tavily, standard web search) only see the surfac
 
 - **Proactively use your browser and platform tools**: When search APIs return shallow SEO fluff or fragmented posts, switch to whatever browser automation or platform CLIs exist in your harness (e.g., `opencli`, `agent-browser`, built-in browser tools, site CLIs) rather than settling for weak snippets.
 - **Mine high-human-density communities for clues**: Search **live lifestyle and practitioner communities** (e.g., Xiaohongshu, Zhihu, Bilibili, Douban, Niuke, Reddit, niche forums) for how real users actually get the data—tool names, mini-programs, shared docs, maintainer handles, screenshots, and **comment-section leads** (comments often beat post bodies).
-- **Use web archives & periphery signals when direct sources fail**: Recover deleted historical pages via web archives (e.g., Wayback Machine), and check indirect "digital exhaust" or periphery actors (e.g., procurement bids, regulatory filings, job boards, ad libraries, prediction markets, video/podcast transcripts, supplier/user reviews) before giving up.
+- **Use web archives & periphery signals when direct sources fail**: Recover deleted historical pages via web archives (e.g., Wayback Machine), and check indirect "digital exhaust" or periphery actors (e.g., procurement bids, regulatory filings, job boards, ad libraries, prediction markets, video/podcast transcripts, supplier/user reviews) before giving up. **Be aggressive in discovering signals, conservative in interpreting them**—distinguish observed facts, proxy indicators, and inferred conclusions.
 - **Respect access boundaries**: Follow platform rules and never bypass CAPTCHAs, auth walls, or paywalls; hand off login or payment to the user when needed.
 
 ## 3. Prefer Public Bulk Data First — Escalate to "Spend Small Money" Over Garbage Data
@@ -43,7 +43,7 @@ Generic search APIs (e.g., Exa, Tavily, standard web search) only see the surfac
 
 ## 4. Export at Scale & Compute Honestly
 
-Once you have a scalable dataset, pull it in bulk and analyze it with local tools (e.g., Python, SQL, spreadsheets) rather than eyeballing anecdotes. Always report **coverage/denominator** (never silently fill missing values with zero), check **same-cohort comparability** and definition changes across years, and tie findings directly to optimizing the user's decision.
+Once you have a scalable dataset, pull it in bulk and analyze it with local tools (e.g., Python, SQL, spreadsheets) rather than eyeballing anecdotes. Always report **coverage/denominator** (when no full registry exists, state that the true total is unknown and gauge coverage via multi-source overlap and blind spots; never silently fill missing values with zero), check **same-cohort comparability** and definition changes across years, and tie findings directly to optimizing the user's decision.
 
 ---
 
